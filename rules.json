@@ -1,0 +1,26 @@
+{
+  "version": "2026-12-07.1",
+  "stripKeys": ["adPlacements", "playerAds", "adSlots", "adBreakHeartbeatParams"],
+  "urlPatterns": [
+    "/youtubei/v1/player",
+    "/youtubei/v1/next",
+    "/youtubei/v1/reel/reel_item_watch"
+  ],
+  "skipSelectors": [
+    ".ytp-skip-ad-button",
+    ".ytp-ad-skip-button",
+    ".ytp-ad-skip-button-modern",
+    ".ytp-ad-skip-button-container button"
+  ],
+  "hideSelectors": [
+    ".video-ads",
+    ".ytp-ad-overlay-container",
+    "#player-ads",
+    "#masthead-ad",
+    "ytd-ad-slot-renderer",
+    "ytd-in-feed-ad-layout-renderer",
+    "ytd-banner-promo-renderer",
+    "ytd-promoted-sparkles-web-renderer"
+  ],
+  "adPlayerClasses": ["ad-showing"]
+}
